@@ -1,0 +1,5 @@
+comparación,KID×1000,FID
+Real test vs. real dev (referencia),53.7 ± 2.6,137.1
+DCGAN sin entrenar vs. real dev,591.9 ± 2.5,479.8
+DCGAN final vs. real dev,238.2 ± 3.3,243.2
+DCGAN final vs. real test,174.2 ± 1.7,229.9

@@ -1,0 +1,3 @@
+partición,fotos,lugares,recortes,iguana % (media),iguana % (p10-p90),"R,G,B medio"
+dev,129,12,4128,8.0,2.5-15.6,"(np.int64(71), np.int64(70), np.int64(69))"
+test,19,4,608,6.7,2.3-13.4,"(np.int64(98), np.int64(99), np.int64(98))"
